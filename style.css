@@ -1,0 +1,502 @@
+* {
+            margin: 0;
+            padding: 0;
+        }
+
+    body {
+        background-color: #E3c9c9;
+    }
+                
+    
+        .grid-container>div {
+            font-size: 30px;
+          
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+        }
+
+        .navbar {
+            background-color: #e4a8ae;
+            grid-column: 1/11;
+            padding: 20px;
+
+            ul {
+                background-color:#e4a8ae;
+                border-radius: 40px;
+                padding: 20px;
+                float: right;
+                list-style: none;
+                display: flex;
+                flex-direction: row;
+
+            }
+
+            li {
+                padding-inline: 20px;
+            }
+
+            a {
+                font-size: 2.5rem;
+                font-family: Algerian;
+                font-weight: 700;
+                text-decoration: none;
+                color: black;
+            }
+
+            #logo:hover {
+                background-color: #E3c9c9;
+                color: black;
+            
+            }
+
+            #logo {
+                padding: 15px;
+                position: absolute;
+                left: 0;
+                border-radius: 40px;
+                color: rgb(0, 0, 0);
+                transition: 0.4s ease-in-out;
+            }
+            #menu{
+                display: none;
+                color: white;
+                    background-color: rgb(202, 7, 241);
+                    padding: 5px;
+                    border-radius: 10px;
+            }
+        }
+
+        .image-section {
+            grid-column: 1/5;
+            text-align: center;
+            padding: 4rem 0px 0px 0px;
+
+            img {
+                border-radius: 50%;
+                width: 50%;
+                height: auto;
+                transition: .3s ease-in-out;
+            }
+            img:hover{
+                transform: rotate(45deg);
+            }
+        }
+
+        .text-section {
+            grid-column: 5/11;
+            display: grid;
+            place-content: center;
+
+            ul {
+                display: flex;
+                list-style: none;
+                flex-direction: column;
+            }
+
+            li:nth-child(1) {
+                font-family: Algerian;
+                font-size: 2rem;
+              text-align: flex;
+                margin-top: 40px;
+            }
+
+            li:nth-child(2) {
+                font-family:Algerian;
+                font-size: 1.5rem;
+                
+            }
+
+        .quote {
+            font-size: 1rem;
+            font-style: Algerian;
+            font-family: Algerian;
+            color:black;
+            margin-top: 60px;
+            text-align:justify;
+
+
+        }
+        }
+
+        .footer {
+            grid-column: 1/11;
+            height: 30vh;
+    
+}
+
+
+
+        @media only screen and (max-width: 1000px) {
+
+            .navbar {
+                background-color: #e4a8ae;
+                ul {
+                    
+                    display: flex;
+                }
+
+                a {
+                    font-size: 2rem;
+                }
+            }
+
+            .image-section {
+                grid-column: 1/4;
+
+                img {
+                    width: 80%;
+                }
+            }
+
+            .text-section {
+                grid-column: 4/11;
+
+                ul {
+                    padding-top: 1rem;
+                }
+
+                li:nth-child(1) {
+                    font-family: Algerian;
+                    font-size: 2rem;
+                }
+
+                li:nth-child(2) {
+                    font-size: 1rem;
+                    font-family: Algerian;
+                }
+            }
+        }
+
+        @media only screen and (max-width: 900px) {
+
+            .navbar {
+                background-color: #e4a8ae;
+
+                    ul {
+                        display: flex;
+                    }
+
+                a {
+                    font-size: 2rem;
+                }
+            }
+
+            .image-section {
+                grid-column: 1/4;
+
+                img {
+                    width: 80%;
+                }
+            }
+
+            .text-section {
+                grid-column: 4/11;
+
+                li:nth-child(1) {
+                    font-family: Algerian;
+                    font-size: 1.5rem;
+                }
+
+                li:nth-child(2) {
+                    font-size: 1.5rem;
+                    font-family: Algerian;
+               
+                }
+                }
+            }
+        
+
+        @media only screen and (max-width: 800px) {
+
+            .navbar {
+                background-color: #e4a8ae;
+                ul {
+                    display: none;
+                }
+
+                #menu {
+                    display: block;
+                    float: right;
+                    font-size: 30px;
+                }
+
+                a {
+                    font-size: 2rem;
+                }
+            }
+
+            .image-section {
+                grid-column: 1/11;
+
+                img {
+                    width: 30%;
+                }
+            }
+
+            .text-section {
+                grid-column: 1/11;
+
+                li:nth-child(1) {
+                    font-family: Algerian;
+                    font-size: 1.5rem;
+                
+                }
+
+                li:nth-child(2) {
+                    font-size: 1.5rem;
+                    font-family: Algerian;
+                }
+            }
+        }
+
+
+        @media only screen and (max-width: 700px) {
+
+            .navbar {
+                background-color: #e4a8ae;
+    
+                ul {
+                    
+                    display: none;
+                }
+
+                #menu {
+                    display: block;
+                    font-size: 50px;
+                    float: right;
+                }
+
+                a {
+                    font-size: 2rem;
+                }
+            }
+
+            .image-section {
+                grid-column: 1/11;
+
+                img {
+                    width: 30%;
+                }
+            }
+
+            .text-section {
+                grid-column: 1/11;
+
+                ul {
+                    padding-top: 1rem;
+                }
+
+                li:nth-child(1) {
+                    font-family: Algerian;
+                    font-size: 1.5rem;
+                }
+
+                li:nth-child(2) {
+                    font-size: 1rem;
+                    font-family: Algerian;
+                }
+            }
+        }
+
+       
+
+        @media only screen and (max-width: 600px) {
+
+            .navbar {
+                background-color: #e4a8ae;
+                ul {
+                    
+                    display: none;
+                }
+
+                #menu {
+                    display: block;
+                    font-size: 50px;
+                    float: right;
+                }
+
+                a {
+                    font-size: 2rem;
+                }
+            }
+
+            .image-section {
+                grid-column: 1/11;
+
+                img {
+                    width: 40%;
+                }
+            }
+
+            .text-section {
+                grid-column: 1/11;
+
+                ul {
+                    padding-top: 1rem;
+                }
+
+                li:nth-child(1) {
+                    font-family: Algerian;
+                    font-size: 1.5rem;
+                }
+
+                li:nth-child(2) {
+                    font-size: 1rem;
+                    font-family: Algerian;
+                }
+
+                 .quote {
+            font-size: 1rem;
+            font-style: Algerian;
+            font-family: Algerian;
+            color:black;
+            margin-top: 30px;
+            text-align:justify;
+
+
+        }
+            }
+        }
+
+        @media only screen and (max-width: 500px) {
+
+            .navbar {
+                background-color: #e4a8ae;
+                ul {
+                    display: none;
+                }
+
+                #menu {
+                    display: block;
+                    float: right;
+                    font-size: 30px;
+                }
+
+                a {
+                    font-size: 2rem;
+                }
+            }
+
+            .image-section {
+                grid-column: 1/11;
+
+                img {
+                    width: 45%;
+                }
+            }
+
+            .text-section {
+                grid-column: 1/11;
+
+                li:nth-child(1) {
+                    font-family: Algerian;
+                    font-size: 1.5rem;
+                }
+
+                li:nth-child(2) {
+                    font-size: 1rem;
+                    font-family: Algerian;
+                }
+
+            }
+        }
+
+        @media only screen and (max-width: 400px) {
+
+            .navbar {
+                background-color: pink;
+
+                ul {
+                    display: none;
+                }
+
+                #menu {
+                    display: block;
+                    float: right;
+                    font-size: 30px;
+                }
+
+                a {
+                    font-size: 1.5rem;
+                }
+            }
+
+            .image-section {
+                grid-column: 1/11;
+
+                img {
+                    width:60%;
+                }
+            }
+
+            .text-section {
+                grid-column: 1/11;
+
+                li:nth-child(1) {
+                    font-family: Algerian;
+                    font-size: 1.5rem;
+                }
+
+                li:nth-child(2) {
+                    font-size: 1rem;
+                    font-family: Algerian;
+                    padding-top: 10px;
+                }
+
+                
+            
+            }
+    
+
+            @media only screen and (max-width: 300px) {
+
+            .navbar {
+                background-color: aqua;
+
+                ul {
+                    display: none;
+                }
+
+                #menu {
+                    display: block;
+                    float: right;
+                    font-size: 30px;
+                }
+
+                a {
+                    font-size: 1.5rem;
+                }
+            }
+
+            .image-section {
+                grid-column: 1/11;
+
+                img {
+                    width:60%;
+                }
+            }
+
+            .text-section {
+                grid-column: 1/11;
+
+                li:nth-child(1) {
+                    font-family: Algerian;
+                    font-size: 1.5rem;
+                }
+
+                li:nth-child(2) {
+                    font-size: 1rem;
+                    font-family: Algerian;
+                    padding-top: 10px;
+                }
+
+                
+            
+            }
+        
+        }
+
+        }
