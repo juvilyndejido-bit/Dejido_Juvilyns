@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset=" UTF-8">
+            <meta name="viewport"  content=" width=device-width,initial scale=1.0"/>
+
+    <link rel="stylesheet" href="style.css">
+  <style>
+    body{
+      background: linear-gradient(red, yellow, orange);
+    }
+
+    .navbar{
+      background-color: gray;
+    }
+  </style>
+      
+</head>
+
+<body>
+
+    <div class="grid-container">
+        <div class="navbar">
+            <a href = "index.html" id="logo" href="">My portfolio</a>
+            <ul>
+
+               <ul id="nav-links" id="nav-links"></ul>
+
+                <li><a href="index.html" class=" active ">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+
+            <span id="menu">&#9776;</span>
+        </div>
+
+        <div class="image-section">
+            <img src="juv.jfif" alt="">
+        </div>
+
+        <div class="text-section">
+         <h2>ABOUT ME</h2>
+            <ul>
+                <li>Hello! I am Juvilyn R. Dejido</li>
+                <li>A 21 years of age from Camansi, Novallas, Tanjay City, Negros Oriental</li>
+                
+            </ul>
+            <p class = "quote">I am an aspiring IT student passionate about design, technology, and innovation. </p>
+        </div>
+
+
+        <div class="footer">
+        </div>
+    </div>
+
+    
+    <script>
+        const menuBar = document.getElementById('menu-bar');
+        const navLinks = document.getElementById('navbar-Links');
+
+        menuBar.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+    </script>
+</body>
+
+</html>
